@@ -8,7 +8,6 @@ const bcrypt = require("bcrypt");
 
 const jwt = require("jsonwebtoken");
 const { userInfo } = require("os");
-require("dotenv").config();
 const fsPromises = require("fs").promises;
 const path = require("path");
 
